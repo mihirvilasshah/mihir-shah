@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mihir Shah — Principal Engineer</title>
+  <meta name="description" content="Mihir Shah is a Principal Engineer in Bengaluru building accessible, scalable web platforms and applied-AI products, and leading the teams that ship them.">
+  <meta name="theme-color" content="#05202f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mihir Shah — Principal Engineer">
+  <meta property="og:description" content="Accessible platforms, applied AI and the teams that ship them.">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/boot.js"></script>
+  <script src="/assets/gl.js" defer></script>
+  <script src="/assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.14v5.42h-4v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.85 1.25-1.85 2.54v4.88H9.5v-11Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+  </svg>
+
+  <header class="nav glass">
+    <a class="brand" href="#home" aria-label="ms. Mihir Shah, back to top">ms<span>.</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="menu" id="menu">
+      <nav aria-label="Sections">
+        <span class="lens" aria-hidden="true"></span>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#lab">Lab</a>
+        <a href="#beyond">Beyond</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <div class="swatches" role="group" aria-label="Colour theme">
+          <button type="button" class="sw sw-midnight" data-pick="midnight" aria-label="Midnight teal and lime"></button>
+          <button type="button" class="sw sw-graphite" data-pick="graphite" aria-label="Graphite and sunshine"></button>
+          <button type="button" class="sw sw-velvet" data-pick="velvet" aria-label="Charcoal, purple and gold"></button>
+          <button type="button" class="sw sw-forest" data-pick="forest" aria-label="Forest, cream and coral"></button>
+          <button type="button" class="sw sw-navy" data-pick="navy" aria-label="Navy, sandal and orange"></button>
+        </div>
+        <button type="button" class="motion-btn" aria-pressed="false">Pause motion</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="wrap">
+        <p class="kicker">
+          <span class="pulse" aria-hidden="true"></span>
+          <span>Principal Engineer at Tricon Infotech · Bengaluru <time id="clock"></time></span>
+        </p>
+        <div class="name-stage">
+          <h1 id="name"><span>Mihir</span> <span>Shah</span></h1>
+          <canvas id="dust" aria-hidden="true"></canvas>
+        </div>
+        <p class="scripts" aria-hidden="true"><span id="script" lang="gu">મિહિર શાહ</span></p>
+
+        <div class="hero-grid">
+          <div>
+            <p class="lead">I build <em>accessible, scalable</em> products, and the teams that ship them.</p>
+            <div class="actions">
+              <a class="metal" data-metal="accent" href="#work"><span>See the work</span></a>
+              <a class="metal" data-metal="silver" href="#contact"><span>Say hello</span></a>
+              <a class="metal" data-metal="copper" href="/assets/Mihir-Shah-Resume.pdf" download><span>Résumé ↓</span></a>
+            </div>
+            <ul class="socials" aria-label="Social profiles">
+              <li><a href="https://www.linkedin.com/in/mihirvilasshah/" target="_blank" rel="noopener me" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a></li>
+              <li><a href="https://github.com/mihirvilasshah" target="_blank" rel="noopener me" aria-label="GitHub"><svg><use href="#i-github"/></svg></a></li>
+              <li><a href="https://www.instagram.com/mihirvilasshah/" target="_blank" rel="noopener me" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a></li>
+            </ul>
+          </div>
+          <aside class="bignum glass" aria-label="Experience">
+            <p class="num"><span data-years>8</span><sup>+</sup></p>
+            <p>years shipping product,<br>from associate to principal</p>
+          </aside>
+        </div>
+      </div>
+      <p class="scroll-cue" aria-hidden="true">Scroll to watch the sun set</p>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <p>Angular ✦ React ✦ TypeScript ✦ Node.js ✦ Python ✦ C# / .NET ✦ Azure ✦ AWS ✦ PostgreSQL ✦ MongoDB ✦ Neo4j ✦ AEM ✦ WCAG 2.1 AA ✦ LangChain ✦ Gemini ✦&nbsp;</p>
+        <p>Angular ✦ React ✦ TypeScript ✦ Node.js ✦ Python ✦ C# / .NET ✦ Azure ✦ AWS ✦ PostgreSQL ✦ MongoDB ✦ Neo4j ✦ AEM ✦ WCAG 2.1 AA ✦ LangChain ✦ Gemini ✦&nbsp;</p>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="wrap block" aria-labelledby="h-about">
+      <p class="label">01 — About</p>
+      <h2 id="h-about" class="reveal">Engineer first. Lead by <em>ownership.</em></h2>
+      <p class="intro reveal">Eight years of progressive responsibility across learning platforms, enterprise content systems and applied-AI prototypes: from front-end accessibility and CI/CD foundations to leading delivery teams and shaping client engagements.</p>
+
+      <div class="bento">
+        <article class="card glass stat wide reveal">
+          <p class="num" data-count="18">18</p>
+          <p>projects contributed to across education, retail and e-commerce</p>
+        </article>
+        <article class="card glass stat reveal">
+          <p class="num" data-count="4">4</p>
+          <p>projects led end-to-end</p>
+        </article>
+        <article class="card glass stat reveal">
+          <p class="num"><span data-count="48">48</span><small>h</small></p>
+          <p>proof of concept that won a platform engagement</p>
+        </article>
+        <article class="card glass reveal">
+          <h3>Clarity before cleverness</h3>
+          <p>Systems that survive handover are the ones a new engineer can read. I invest in contracts, diagrams and documentation the way I invest in code.</p>
+        </article>
+        <article class="card glass reveal">
+          <h3>Accessibility is architecture</h3>
+          <p>WCAG 2.1 AA is not a retrofit. Semantics, focus order and contrast belong in the first pull request, not the pre-launch audit.</p>
+        </article>
+        <article class="card glass reveal">
+          <h3>Own the outcome</h3>
+          <p>Estimates I can defend, risks I raise early, and bugs I chase to root cause. Delivery is a team sport with a named owner.</p>
+        </article>
+        <article class="card glass reveal">
+          <h3>Grow the people</h3>
+          <p>I run brainstorming sessions and learning paths, because a stronger team ships stronger software than any single engineer.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="wrap block" aria-labelledby="h-exp">
+      <p class="label">02 — Experience</p>
+      <h2 id="h-exp" class="reveal">One company, four <em>levels up.</em></h2>
+      <p class="intro reveal">Tricon Infotech, Bengaluru · July 2018 to present</p>
+
+      <ol class="ladder reveal">
+        <li><span>01</span>Associate Software Engineer</li>
+        <li><span>02</span>Senior Software Engineer</li>
+        <li><span>03</span>Team Lead</li>
+        <li class="now"><span>04 · now</span>Principal Engineer</li>
+      </ol>
+
+      <div class="split">
+        <ul class="highlights reveal">
+          <li>Led 4 projects end-to-end and contributed to 18, spanning platform engineering, accessibility and AI prototyping.</li>
+          <li>Owned front-end architecture for multi-module, LMS-embeddable libraries used across several learning products.</li>
+          <li>Drove WCAG 2.1 AA and UI performance workstreams, turning compliance from an audit finding into an engineering habit.</li>
+          <li>Designed and templated CI/CD pipelines, standardising release flow across projects and environments.</li>
+          <li>Mentored teammates through brainstorming sessions and structured learning paths.</li>
+          <li>Built a 48-hour career-coaching proof of concept that secured a platform engagement and helped expand teams.</li>
+        </ul>
+        <div class="side">
+          <article class="card glass reveal">
+            <p class="label">Before that · Dec 2016</p>
+            <h3>Android Development Intern</h3>
+            <p>Glocal Technologies, Lucknow. Designed and built a fitness-domain Android app in four weeks.</p>
+          </article>
+        </div>
+      </div>
+
+      <dl class="skills">
+        <div class="reveal"><dt>Frontend</dt><dd>Angular 2+, React, Bootstrap, jQuery, responsive systems, cross-browser delivery</dd></div>
+        <div class="reveal"><dt>Backend</dt><dd>Node.js, C# / .NET, REST API design and integration, authentication flows</dd></div>
+        <div class="reveal"><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Java, C, C++, PHP, HTML, CSS / SCSS</dd></div>
+        <div class="reveal"><dt>Applied AI</dt><dd>Google Gemini, Azure Speech, DALL·E, LangChain, prompt engineering, RAG patterns</dd></div>
+        <div class="reveal"><dt>Data</dt><dd>PostgreSQL, MySQL, Oracle, MongoDB, Neo4j</dd></div>
+        <div class="reveal"><dt>Cloud &amp; DevOps</dt><dd>Azure, Azure Pipelines, CircleCI, AWS, Git, CI/CD templating</dd></div>
+        <div class="reveal"><dt>Accessibility</dt><dd>WCAG 2.1 AA, semantic HTML, keyboard navigation, focus management, contrast</dd></div>
+        <div class="reveal"><dt>Architecture &amp; quality</dt><dd>Modular libraries, design docs, ER diagrams, data dictionaries, Karma / Jasmine</dd></div>
+      </dl>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="wrap block" aria-labelledby="h-work">
+      <p class="label">03 — Selected work</p>
+      <h2 id="h-work" class="reveal">Platforms people <em>learn</em> on.</h2>
+      <p class="intro reveal">Client names are withheld; each study is described by industry. Open one for the challenge, approach and outcome.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="ai" aria-pressed="false">AI &amp; Data</button>
+        <button type="button" data-filter="platform" aria-pressed="false">Platform</button>
+        <button type="button" data-filter="a11y" aria-pressed="false">Accessibility</button>
+        <button type="button" data-filter="enterprise" aria-pressed="false">Enterprise</button>
+      </div>
+
+      <div class="grid cases">
+        <article class="card glass case feature reveal" data-tags="platform a11y">
+          <p class="label">Leading EdTech organisation · Team lead</p>
+          <h3>Career Discovery Platform</h3>
+          <p>Helps students in grades 6–12 find their Holland (RIASEC) interest profile and explore matching careers.</p>
+          <ul class="chips"><li>Angular</li><li>C# / .NET</li><li>Azure Pipelines</li><li>WCAG 2.1 AA</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>Assessment products live or die on trust: legible and navigable for young users on any device, WCAG 2.1 AA, and a data-heavy result set that stays fast while a cross-functional team ships continuously.</p>
+            <h4>Approach</h4><ul><li>Led the delivery team: planned work, assigned ownership, unblocked the front end.</li><li>Built semantics, focus order, contrast and keyboard paths through the whole assessment.</li><li>Shaped response structures with backend engineers before screens were built.</li><li>Templated Azure Pipelines so CI/CD was reproducible per environment.</li><li>Authored the user guide, FAQ, technical design, architecture and ER diagrams and data dictionary.</li></ul>
+            <h4>Outcome</h4><ul><li>Accessibility built into delivery, not bolted on.</li><li>One templated pipeline reused across environments.</li><li>New team members onboarded from documentation, not tribal knowledge.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case feature reveal" data-tags="ai">
+          <p class="label">Applied-AI prototype · Full stack</p>
+          <h3>AI Speaking Coach</h3>
+          <p>Listens to a learner read aloud, scores pronunciation in real time and illustrates a branching story.</p>
+          <ul class="chips"><li>React</li><li>Azure Speech</li><li>Gemini</li><li>DALL·E</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>Speech scoring, story generation and image generation each fail differently. Latency, fallbacks and prompts had to be designed as one system.</p>
+            <h4>Approach</h4><ul><li>React interface for story selection, recording and feedback.</li><li>Azure Speech Services for pronunciation assessment.</li><li>Gemini prompts that generate branching stories from the learner's path.</li><li>DALL·E prompts tuned for consistent scene illustrations.</li></ul>
+            <h4>Outcome</h4><ul><li>Three AI services working in a single flow.</li><li>Reusable prompt patterns for story and image generation.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="ai">
+          <p class="label">Applied-AI prototype</p>
+          <h3>Semantic Knowledge Graph</h3>
+          <p>An LLM tags documents automatically and Neo4j serves fast semantic retrieval over the relationships.</p>
+          <ul class="chips"><li>Python</li><li>LangChain</li><li>Neo4j</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>Flat tags retrieve poorly. The interesting part was modelling tag-to-tag and tag-to-document relationships so retrieval follows meaning.</p>
+            <h4>Approach</h4><ul><li>Streamlit interface for fast iteration.</li><li>LLM extraction of metadata and relationships.</li><li>Graph model in Neo4j for traversal and semantic search.</li></ul>
+            <h4>Outcome</h4><ul><li>Showed LLM + graph retrieval as a viable product pattern.</li><li>Replaced manual tagging in the prototype workflow.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="platform">
+          <p class="label">Global learning solutions provider</p>
+          <h3>Virtual Tutoring Services</h3>
+          <p>Scheduling, session tracking and structured tutor feedback for three very different audiences.</p>
+          <ul class="chips"><li>Angular</li><li>.NET</li><li>Azure</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>Schedulers, tutors and learners share one surface with different permissions and expectations of speed.</p>
+            <h4>Approach</h4><ul><li>Angular interface for scheduling, tracking and feedback.</li><li>API integration with structures shaped alongside the backend team.</li><li>WCAG 2.1 AA and performance work across key journeys.</li></ul>
+            <h4>Outcome</h4><ul><li>One consistent interface for three user roles.</li><li>Improvements carried into the shared pipeline.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="platform a11y enterprise">
+          <p class="label">Global education technology provider</p>
+          <h3>Writing Assessment Library</h3>
+          <p>Essay assignments that embed inside partner learning platforms without forking the codebase.</p>
+          <ul class="chips"><li>Angular</li><li>Node.js</li><li>CircleCI</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>An embeddable library inherits an unknown host page: its styles, viewport and assistive-technology setup. It also has to be measurable.</p>
+            <h4>Approach</h4><ul><li>Angular interface for authoring and taking assignments.</li><li>WCAG 2.1 AA practices that hold in any host shell.</li><li>Google Analytics instrumentation and CircleCI pipeline ownership.</li></ul>
+            <h4>Outcome</h4><ul><li>One library shipped into multiple host platforms.</li><li>Accessibility and analytics built into the embeddable contract.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="platform enterprise">
+          <p class="label">Global learning solutions provider</p>
+          <h3>Virtual Labs</h3>
+          <p>Simulated lab experiments inside an LMS, so lab work can happen without a physical lab.</p>
+          <ul class="chips"><li>Angular</li><li>Node.js</li><li>CI/CD</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>A learner who loses a step loses the experiment. Progress had to persist reliably inside a host we didn't control.</p>
+            <h4>Approach</h4><ul><li>Experiment surface and step-by-step interaction model.</li><li>API contracts for experiment state with backend engineers.</li><li>Owned deployment across environments.</li></ul>
+            <h4>Outcome</h4><ul><li>Lab experiences delivered inside existing LMS products.</li><li>Release process owned from build to promotion.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="platform enterprise">
+          <p class="label">Global learning solutions provider</p>
+          <h3>3D Anatomy Explorer</h3>
+          <p>Quizzes, virtual dissection and 3D models packaged as a plug-in learning module.</p>
+          <ul class="chips"><li>Angular</li><li>3D web</li><li>Quizzes</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>Rich 3D and dissection interactions are expensive to render and easy to make inaccessible. The module needed depth and restraint.</p>
+            <h4>Approach</h4><ul><li>Angular interaction layer for quizzes, dissection views and models.</li><li>Backend API integration for assessment content.</li><li>Environment deployments through the shared pipeline.</li></ul>
+            <h4>Outcome</h4><ul><li>Immersive content in a standard LMS-embeddable module.</li><li>Reusable patterns for 3D-heavy learning content.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="enterprise">
+          <p class="label">Leading global retail enterprise</p>
+          <h3>Enterprise Intranet Platform</h3>
+          <p>Content-driven intranet sites on Adobe Experience Manager, designed, built and published end-to-end.</p>
+          <ul class="chips"><li>AEM</li><li>HTL / Sightly</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>Enterprise content at scale is a governance problem: reusable components, editorial consistency and predictable publishing.</p>
+            <h4>Approach</h4><ul><li>Designed and developed experiences with HTL components.</li><li>Proposed design directions grounded in the content.</li><li>Managed workload, assigned tasks and owned publishing.</li></ul>
+            <h4>Outcome</h4><ul><li>One accountable workstream for design and delivery.</li><li>Editors publish without engineering involvement.</li></ul>
+          </template>
+        </article>
+
+        <article class="card glass case reveal" data-tags="enterprise">
+          <p class="label">Global e-commerce platform</p>
+          <h3>Badging &amp; Achievements Engine</h3>
+          <p>Merchant achievements awarded from platform events and surfaced through template integration.</p>
+          <ul class="chips"><li>Angular</li><li>Node.js</li><li>MongoDB</li><li>Webhooks</li></ul>
+          <button type="button" class="open">Read case study</button>
+          <template>
+            <h4>Challenge</h4><p>The integration surface was a hosted platform, not a codebase we owned. Events, templates and persistence had to work within its rules.</p>
+            <h4>Approach</h4><ul><li>Researched the platform's extension model before designing the data flow.</li><li>Angular front end and Node.js + MongoDB backend.</li><li>Template-layer integration and webhook handling.</li></ul>
+            <h4>Outcome</h4><ul><li>Awards automated from events instead of manual admin.</li><li>Badge state owned by our service.</li></ul>
+          </template>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lab -->
+    <section id="lab" class="wrap block" aria-labelledby="h-lab">
+      <p class="label">04 — The lab</p>
+      <h2 id="h-lab" class="reveal">Built after hours. <em>Live</em> right now.</h2>
+      <p class="intro reveal">Side projects from my GitHub. <span id="repo-count"></span></p>
+
+      <div class="grid lab">
+        <article class="card glass reveal" data-repo="jarvis-codebase">
+          <h3>Knowledge Galaxy</h3>
+          <p>A cinematic 3D map of a knowledge base, with chat that answers only from your own notes.</p>
+          <p class="links"><a href="https://jarvis-codebase.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://github.com/mihirvilasshah/jarvis-codebase" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="wealth-os">
+          <h3>WealthOS</h3>
+          <p>A private wealth command centre: invite-only sign-in, MFA, and a FIFO, returns and FX engine.</p>
+          <p class="links"><a href="https://wealth-os-liard.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://github.com/mihirvilasshah/wealth-os" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="OptionsLab">
+          <h3>Options Lab</h3>
+          <p>Options trading from first principles: 28 lessons, payoff simulators, calculators and paper trading.</p>
+          <p class="links"><a href="https://options-lab-sepia.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://github.com/mihirvilasshah/OptionsLab" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="Query-Pilot">
+          <h3>QueryPilot</h3>
+          <p>Database and SQL intelligence: import a schema, trace dependencies, view ER diagrams and analyse risk.</p>
+          <p class="links"><a href="https://query-pilot-gilt.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://github.com/mihirvilasshah/Query-Pilot" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="explode-radar">
+          <h3>Explode Radar</h3>
+          <p>A multi-asset breakout scanner across Indian and US stocks, mutual funds, crypto and commodities.</p>
+          <p class="links"><a href="https://explode-radar.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://github.com/mihirvilasshah/explode-radar" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="pokemon-showdown">
+          <h3>Pokémon Battle Simulator</h3>
+          <p>A fan-made, unofficial cinematic battler with a deterministic, testable engine on PokéAPI data.</p>
+          <p class="links"><a href="https://pokemon-showdown-simulator.vercel.app" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://github.com/mihirvilasshah/pokemon-showdown" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="PromptLens">
+          <h3>PromptLens</h3>
+          <p>A searchable library of AI photo-editing prompts with a command palette and one-click copy.</p>
+          <p class="links"><a href="https://github.com/mihirvilasshah/PromptLens" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+        <article class="card glass reveal" data-repo="Beyblade-Battle-Simulator">
+          <h3>Beyblade X Arena</h3>
+          <p>A fan-made, physics-inspired battle simulator with seeded matches in a canvas-rendered stadium.</p>
+          <p class="links"><a href="https://github.com/mihirvilasshah/Beyblade-Battle-Simulator" target="_blank" rel="noopener">Code</a><span class="updated"></span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section id="journey" class="wrap block" aria-labelledby="h-journey">
+      <p class="label">05 — Journey</p>
+      <h2 id="h-journey" class="reveal">Five cities, one <em>through-line.</em></h2>
+      <ol class="journey">
+        <li class="reveal"><h3>Dubai</h3><p>The Indian High School · 2012</p></li>
+        <li class="reveal"><h3>Mumbai</h3><p>Bombay, one of the cities I call mine</p></li>
+        <li class="reveal"><h3>Hyderabad</h3><p>Sri Chaitanya Junior College · 2014</p></li>
+        <li class="reveal"><h3>Vellore</h3><p>B.Tech at VIT · 2014–2018</p></li>
+        <li class="reveal"><h3>Bengaluru</h3><p>Tricon Infotech · 2018 to now</p></li>
+      </ol>
+
+      <div class="grid edu">
+        <article class="card glass reveal">
+          <p class="label">Education</p>
+          <ul class="plain">
+            <li><strong>MBA</strong> Liverpool Business School, LJMU <span>2021–2023</span></li>
+            <li><strong>PGPM</strong> Institute of Management Technology, Ghaziabad <span>2021–2022</span></li>
+            <li><strong>B.Tech, CSE</strong> Vellore Institute of Technology <span>2014–2018</span></li>
+          </ul>
+        </article>
+        <article class="card glass reveal">
+          <p class="label">Certifications</p>
+          <ul class="plain">
+            <li><a href="https://www.credly.com/badges/2e81e8b5-0387-4b25-8ca2-1bf07e505e7d" target="_blank" rel="noopener"><strong>AWS Certified Cloud Practitioner</strong></a> <span>2025–2028</span></li>
+            <li><a href="https://learn.microsoft.com/en-in/users/mihirvilaskumarshah-6510/credentials/6034c9abc2221cfa" target="_blank" rel="noopener"><strong>GitHub Copilot</strong></a> Microsoft <span>2026–2028</span></li>
+          </ul>
+          <p class="label spaced">Speaks</p>
+          <p>English · Hindi · Gujarati · Telugu</p>
+        </article>
+        <article class="card glass reveal">
+          <p class="label">Publication · IJRASET, April 2018</p>
+          <h3>Authenticating electronic voting machines</h3>
+          <p>A two-factor scheme pairing face recognition with RFID to address impersonation at the point of vote. Volume 6, Issue IV.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Beyond -->
+    <section id="beyond" class="block beyond" aria-labelledby="h-beyond">
+      <div class="wrap">
+        <p class="label">06 — Beyond code</p>
+        <h2 id="h-beyond">Who’s there in the <em>dark?</em></h2>
+        <p class="intro">Move your cursor, or tap, to look around.</p>
+        <button type="button" class="lights">Lights on</button>
+        <div class="grid hobbies">
+          <article class="card"><h3>Travel</h3><p>Growing up between Dubai and India made movement a habit rather than an event.</p></article>
+          <article class="card"><h3>Calligraphy</h3><p>Letterforms are typography with consequences. It quietly informs how I think about rhythm and spacing on screen.</p></article>
+          <article class="card"><h3>Cinema</h3><p>A good film is systems thinking with a deadline: pacing, structure and payoff.</p></article>
+          <article class="card"><h3>Badminton</h3><p>Fast feedback loops and no build step.</p></article>
+          <article class="card"><h3>Personal finance</h3><p>Compounding is the most underrated engineering concept. Hence the trackers and scanners in the lab.</p></article>
+          <article class="card"><h3>Giving time back</h3><p>IEEE MTTS Android workshop and hackathon, teaching at an orphanage in Vellore, and school-kit drives with Youth for Seva.</p></article>
+        </div>
+      </div>
+      <div class="torch" aria-hidden="true"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="wrap block contact" aria-labelledby="h-contact">
+      <p class="label">07 — Contact</p>
+      <h2 id="h-contact" class="reveal">Let’s build something <em>unforgettable.</em></h2>
+      <p class="intro reveal">Open to principal-level engineering and technical leadership conversations.</p>
+      <div class="actions reveal">
+        <a class="metal big" data-metal="accent" href="mailto:mihirvilasshah@gmail.com"><span>mihirvilasshah@gmail.com</span></a>
+        <button type="button" class="metal big" data-metal="silver" id="copy"><span>Copy email</span></button>
+      </div>
+      <p class="toast" role="status" aria-live="polite"></p>
+      <ul class="connect">
+        <li class="reveal"><a class="card glass" href="https://www.linkedin.com/in/mihirvilasshah/" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><strong>LinkedIn</strong><span>in/mihirvilasshah</span></a></li>
+        <li class="reveal"><a class="card glass" href="https://github.com/mihirvilasshah?tab=repositories" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-github"/></svg><strong>GitHub</strong><span>@mihirvilasshah</span></a></li>
+        <li class="reveal"><a class="card glass" href="https://www.instagram.com/mihirvilasshah/" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-instagram"/></svg><strong>Instagram</strong><span>@mihirvilasshah</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© <span id="year">2026</span> Mihir Shah · Bengaluru</p>
+    <a href="#home">Back to sunrise ↑</a>
+  </footer>
+
+  <dialog id="case" aria-labelledby="case-title">
+    <form method="dialog"><button type="submit" class="close" aria-label="Close">✕</button></form>
+    <p class="label" id="case-label"></p>
+    <h3 id="case-title">Case study</h3>
+    <div id="case-body"></div>
+  </dialog>
+</body>
+</html>
